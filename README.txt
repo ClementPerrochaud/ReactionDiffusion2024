@@ -56,5 +56,9 @@ Afin de mettre a jour cette derniere, on utilise de concert :
 
 
 Des exemples de quelques experiences que j'ai pu faire sont disponibles ici :
-...
-
+https://youtu.be/XdqkIv0O58k?si=T0QCCRo4vGG7PL6i \
+https://youtu.be/IynsAwfDXsI?si=kvzlUI_rz8t6u_yI \
+https://youtu.be/TXj6X8356ow?si=Y1VtJYtL9wIz38ZX \ 
+https://youtu.be/nQ6DjG8fg2g?si=wrfNTdiWAn1YaFp9 \
+https://youtu.be/mLZoExYqZrw?si=Gm7VBnZh-lWHOByK \
+https://youtu.be/ZskcFG6VmoQ?si=LT998Ld6kHi0TR8f
